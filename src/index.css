@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-brutal: 'Syne', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --theme-bg: #F8F3EB;
+  --theme-bg-subtle: #EDE4D6;
+  --theme-bg-elevated: #E4D8C7;
+  --theme-surface: #FFFFFF;
+  --theme-text: #120E0A;
+  --theme-text-muted: #5C4F44;
+  --theme-border: rgba(18, 14, 10, 0.1);
+  --theme-border-strong: rgba(18, 14, 10, 0.22);
+  
+  /* Experimental Accents */
+  --theme-butter: #FFE500;
+  --theme-gold: #E08418;
+  --theme-tomato: #E63715;
+  --theme-acid: #D2FF00;
+  --theme-cobalt: #1E40FF;
+  --theme-custard: #FFDF40;
+  --theme-pistachio: #7AA64C;
+  --theme-berry: #C42657;
+  --theme-espresso: #120E0A;
+}
+
+html.dark {
+  --theme-bg: #0C0907;
+  --theme-bg-subtle: #17120E;
+  --theme-bg-elevated: #241D17;
+  --theme-surface: #1A1410;
+  --theme-text: #FAF5ED;
+  --theme-text-muted: #ABA095;
+  --theme-border: rgba(250, 245, 237, 0.1);
+  --theme-border-strong: rgba(250, 245, 237, 0.24);
+  
+  /* Experimental Accents */
+  --theme-butter: #FFE500;
+  --theme-gold: #FF9B26;
+  --theme-tomato: #FF4520;
+  --theme-acid: #D2FF00;
+  --theme-cobalt: #385BFF;
+  --theme-custard: #FFE659;
+  --theme-pistachio: #95CC5C;
+  --theme-berry: #E63B72;
+  --theme-espresso: #0C0907;
+}
+
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-brutal {
+  font-family: var(--font-brutal);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Custom editorial text balance */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-butter);
+}
+
+/* Custom organic dough and flour dust micro grain */
+.bakery-grain {
+  background-image: radial-gradient(rgba(18, 14, 10, 0.07) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+html.dark .bakery-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+}
+
+/* Kinetic ticker animations */
+@keyframes ticker {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes tickerReverse {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+
+.animate-ticker-reverse {
+  display: flex;
+  width: max-content;
+  animation: tickerReverse 28s linear infinite;
+}
+
+.animate-ticker:hover,
+.animate-ticker-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Gentle pulse for bakery ovens */
+@keyframes ovenGlow {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.06); }
+}
+
+.animate-oven-glow {
+  animation: ovenGlow 3.5s ease-in-out infinite;
+}
+
+/* Text clipping marquee outline */
+.stroke-text {
+  -webkit-text-stroke: 1.5px currentColor;
+  color: transparent;
+}
+
+.dark .stroke-text {
+  -webkit-text-stroke: 1.5px currentColor;
+  color: transparent;
+}
+
+/* Kinetic slow spin */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+

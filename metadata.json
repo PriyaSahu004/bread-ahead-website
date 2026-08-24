@@ -1,0 +1,6 @@
+{
+  "name": "Bread Ahead × JOYFUL",
+  "description": "A scroll-driven creative editorial digital experience for Bread Ahead London celebrating everyday moments of joy through artisanal sourdough, iconic custard doughnuts, and baking craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
